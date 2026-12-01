@@ -20,6 +20,8 @@ error[E0277]: `T` doesn't implement `std::fmt::Display`
 note: required by a bound in `fmt_value`
  --> src/lib.rs
   |
+  | pub trait CacheDiff {
+...
   |     fn fmt_value<T: std::fmt::Display>(&self, value: &T) -> String {
   |                     ^^^^^^^^^^^^^^^^^ required by this bound in `CacheDiff::fmt_value`
   = note: this error originates in the derive macro `CacheDiff` (in Nightly builds, run with -Z macro-backtrace for more info)
